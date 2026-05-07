@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Text Repeater Pro</title>
+
+<style>
+:root {
+    --primary: #ff7a00;
+    --secondary: #ffb347;
+    --bg: #ffffff;
+    --text: #000;
+}
+
+body.dark {
+    --bg: #1e1e1e;
+    --text: #fff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+}
+
+.container {
+    width: 95%;
+    max-width: 700px;
+    background: var(--bg);
+    color: var(--text);
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+h1 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+textarea, input {
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid var(--primary);
+    outline: none;
+    font-size: 15px;
+}
+
+.output {
+    margin-top: 15px;
+    padding: 15px;
+    background: #fff3e6;
+    border-radius: 12px;
+    border: 2px dashed var(--primary);
+    height: 320px; /* BIGGER OUTPUT BOX */
+    overflow-y: auto;
+    text-align: left;
+    white-space: pre-wrap;
+    font-size: 14px;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+}
+
+.toggle {
+    background: #ddd;
+    color: #000;
+}
+
+/* AD SECTION */
+.ad-box {
+    margin-top: 20px;
+    padding: 10px;
+    background: transparent;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🔥 Text Repeater Pro</h1>
+
+    <textarea id="text" placeholder="Type text (emoji supported 😀🔥)"></textarea>
+    <input type="number" id="count" placeholder="Repeat count (e.g. 1000)">
+
+    <div class="actions">
+        <button onclick="copyText()">Copy</button>
+        <button class="toggle" onclick="toggleTheme()">Theme</button>
+    </div>
+
+    <div class="output" id="output"></div>
+
+    <!-- 🔥 ADSTERA AD PLACEMENT (BOTTOM) -->
+    <div class="ad-box">
+        <script async="async" data-cfasync="false" src="https://pl29039651.profitablecpmratenetwork.com/b808f70a26b6f2d70791f8404a741c26/invoke.js"></script>
+        <div id="container-b808f70a26b6f2d70791f8404a741c26"></div>
+    </div>
+
+</div>
+
+<script>
+const textInput = document.getElementById("text");
+const countInput = document.getElementById("count");
+const outputDiv = document.getElementById("output");
+
+let frameId;
+let currentTaskId = 0;
+
+// ULTRA FAST GENERATOR
+function generateFast() {
+    cancelAnimationFrame(frameId);
+    currentTaskId++;
+    const taskId = currentTaskId;
+
+    const text = textInput.value;
+    let count = parseInt(countInput.value);
+
+    if (!text || isNaN(count) || count <= 0) {
+        outputDiv.textContent = "";
+        return;
+    }
+
+    const maxSafe = 1000000;
+    count = Math.min(count, maxSafe);
+
+    let i = 0;
+    let buffer = [];
+
+    function loop() {
+        if (taskId !== currentTaskId) return;
+
+        let start = performance.now();
+
+        while (i < count && (performance.now() - start < 8)) {
+            buffer.push(text);
+            i++;
+        }
+
+        outputDiv.textContent = buffer.join("\n");
+
+        if (i < count) {
+            frameId = requestAnimationFrame(loop);
+        }
+    }
+
+    frameId = requestAnimationFrame(loop);
+}
+
+// SMART INPUT HANDLING
+let debounce;
+textInput.addEventListener("input", trigger);
+countInput.addEventListener("input", trigger);
+
+function trigger() {
+    clearTimeout(debounce);
+    debounce = setTimeout(generateFast, 100);
+}
+
+// COPY
+function copyText() {
+    navigator.clipboard.writeText(outputDiv.textContent);
+}
+
+// THEME
+function toggleTheme() {
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>    margin-top:10px;
+    padding:12px;
+    border-radius:10px;
+    border:2px solid var(--primary);
+    outline:none;
+    font-size:15px;
+}
+
+textarea{
+    height:110px;
+    resize:none;
+}
+
+.output{
+    margin-top:15px;
+    padding:15px;
+    background:#fff3e6;
+    border-radius:12px;
+    border:2px dashed var(--primary);
+    height:320px;
+    overflow-y:auto;
+    text-align:left;
+    white-space:pre-wrap;
+    font-size:14px;
+}
+
+.actions{
+    display:flex;
+    gap:10px;
+    margin-top:10px;
+}
+
+button{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    color:white;
+    font-size:15px;
+}
+
+.toggle{
+    background:#ddd;
+    color:#000;
+}
+
+/* AD AREA */
+.ad-box{
+    margin-top:20px;
+    min-height:100px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🔥 Text Repeater Pro</h1>
+
+    <textarea id="text" placeholder="Type text 😀🔥"></textarea>
+
+    <input type="number" id="count" placeholder="Repeat count">
+
+    <div class="actions">
+        <button onclick="copyText()">Copy</button>
+        <button class="toggle" onclick="toggleTheme()">Theme</button>
+    </div>
+
+    <div class="output" id="output"></div>
+
+    <!-- ADSTERA CONTAINER -->
+    <div class="ad-box">
+        <div id="container-b808f70a26b6f2d70791f8404a741c26"></div>
+    </div>
+
+</div>
+
+<script>
+const textInput = document.getElementById("text");
+const countInput = document.getElementById("count");
+const outputDiv = document.getElementById("output");
+
+let frameId;
+let taskId = 0;
+
+// FAST GENERATOR
+function generateFast(){
+
+    cancelAnimationFrame(frameId);
+
+    taskId++;
+    const current = taskId;
+
+    const text = textInput.value;
+    let count = parseInt(countInput.value);
+
+    if(!text || isNaN(count) || count <= 0){
+        outputDiv.textContent = "";
+        return;
+    }
+
+    count = Math.min(count, 1000000);
+
+    let i = 0;
+    const buffer = [];
+
+    function render(){
+
+        if(current !== taskId) return;
+
+        const start = performance.now();
+
+        while(i < count && performance.now() - start < 8){
+            buffer.push(text);
+            i++;
+        }
+
+        outputDiv.textContent = buffer.join("\\n");
+
+        if(i < count){
+            frameId = requestAnimationFrame(render);
+        }
+    }
+
+    frameId = requestAnimationFrame(render);
+}
+
+// LIVE TYPING
+let debounce;
+
+function trigger(){
+    clearTimeout(debounce);
+    debounce = setTimeout(generateFast,100);
+}
+
+textInput.addEventListener("input", trigger);
+countInput.addEventListener("input", trigger);
+
+// COPY
+function copyText(){
+    navigator.clipboard.writeText(outputDiv.textContent);
+}
+
+// THEME
+function toggleTheme(){
+    document.body.classList.toggle("dark");
+}
+
+/* =========================
+   FIXED ADSTERRA LOADER
+========================= */
+
+function loadAdsterra(){
+
+    // Prevent duplicate loading
+    if(document.getElementById("adsterra-script")) return;
+
+    const script = document.createElement("script");
+
+    script.id = "adsterra-script";
+
+    script.async = true;
+
+    script.setAttribute("data-cfasync","false");
+
+    script.src =
+    "https://pl29039651.profitablecpmratenetwork.com/b808f70a26b6f2d70791f8404a741c26/invoke.js";
+
+    document.body.appendChild(script);
+}
+
+// Load ad after page fully ready
+window.addEventListener("load", () => {
+    setTimeout(loadAdsterra, 500);
+});
+</script>
+
+</body>
+</html>
